@@ -25,4 +25,4 @@ pip install numpy matplotlib notebook
 jupyter notebook
 ```
 
-Ouvrir ensuite `PYTHON4AI.ipynb` et exécuter le notebook dans l'ordre.
+Ouvrir ensuite `mini_projet.ipynb` et exécuter le notebook dans l'ordre.
